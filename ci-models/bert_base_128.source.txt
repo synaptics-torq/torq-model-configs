@@ -1,0 +1,9 @@
+model: bert-base-128-bf16.onnx (onnxmodelzoo/bert_Opset18 @ 76545f61, bf16 conversion)
+assignments: 424 nss, 3 host
+  Derived from the discovery map of the fp32 model: the same op set (only the
+  three embedding Gathers fail on NSS) mapped onto the bf16 import's source
+  locations. An NSS gather unrolls the 30522x768 table into 33 MB of program,
+  which fails to compile ("Not enough space available for NSS programs").
+  Softmax runs on NSS, unlike the pre-dtype map of the same model.
+note: the bf16 model carries the attention-mask sentinel already clamped;
+  no compiler-side clamp is needed on this artifact.
