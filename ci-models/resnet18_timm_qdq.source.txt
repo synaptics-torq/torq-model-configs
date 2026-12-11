@@ -1,0 +1,3 @@
+model: onnxmodelzoo/resnet18_Opset18_timm @ 762f47d2
+flags: --quantize --full-integer --quant-format qdq --quant-dtype A8W8 --skip-executors=css
+assignments: 31 nss, 1 failing

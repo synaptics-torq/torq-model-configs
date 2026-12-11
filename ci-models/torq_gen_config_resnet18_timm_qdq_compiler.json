@@ -1,0 +1,98 @@
+{
+  "op_assignments": {
+    "237:12": {
+      "executor": "nss"
+    },
+    "243:12": {
+      "executor": "nss"
+    },
+    "246:12": {
+      "executor": "nss"
+    },
+    "249:12": {
+      "executor": "nss"
+    },
+    "252:12": {
+      "executor": "nss"
+    },
+    "255:12": {
+      "executor": "nss"
+    },
+    "258:12": {
+      "executor": "nss"
+    },
+    "261:12": {
+      "executor": "nss"
+    },
+    "262:12": {
+      "executor": "nss"
+    },
+    "267:12": {
+      "executor": "nss"
+    },
+    "270:12": {
+      "executor": "nss"
+    },
+    "273:12": {
+      "executor": "nss"
+    },
+    "276:12": {
+      "executor": "nss"
+    },
+    "279:12": {
+      "executor": "nss"
+    },
+    "282:12": {
+      "executor": "nss"
+    },
+    "283:12": {
+      "executor": "nss"
+    },
+    "288:12": {
+      "executor": "nss"
+    },
+    "291:12": {
+      "executor": "nss"
+    },
+    "294:12": {
+      "executor": "nss"
+    },
+    "297:12": {
+      "executor": "nss"
+    },
+    "300:12": {
+      "executor": "nss"
+    },
+    "303:12": {
+      "executor": "nss"
+    },
+    "304:12": {
+      "executor": "nss"
+    },
+    "309:12": {
+      "executor": "nss"
+    },
+    "312:12": {
+      "executor": "nss"
+    },
+    "315:12": {
+      "executor": "nss"
+    },
+    "318:12": {
+      "executor": "nss"
+    },
+    "321:12": {
+      "executor": "nss"
+    },
+    "324:12": {
+      "executor": "nss"
+    },
+    "327:12": {
+      "executor": "nss"
+    },
+    "330:12": {
+      "executor": "nss"
+    }
+  },
+  "model_name": "resnet18_Opset18_timm"
+}

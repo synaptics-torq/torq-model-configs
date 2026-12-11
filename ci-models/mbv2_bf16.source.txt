@@ -1,0 +1,3 @@
+model: Synaptics/torch_models @ a9c9435e2a4d6066d686a8c672b4e3e378ea807c / mbv2-bf16.onnx
+importer: python -m iree.compiler.tools.import_onnx --data-prop
+generated: 2026-12-09 with torq-gen-config discover --skip-mode --skip-executors=css
