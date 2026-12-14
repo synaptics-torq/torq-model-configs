@@ -1,0 +1,9 @@
+model: onnxmodelzoo/bert_Opset18 @ 76545f61 (bert_Opset18.onnx, fp32, opset 18)
+flags: --auto-convert-dtypes --skip-executors=css (discovery, --dedup-layers)
+assignments: 424 nss, 3 host
+  The three embedding Gathers (word, position, token type) are host: an NSS
+  gather unrolls the 30522x768 table into 33 MB of program, which fails to
+  compile ("Not enough space available for NSS programs"). Softmax runs on NSS.
+note: the compiler clamps the attention-mask sentinel (-3.4028235e38, just
+  below the largest finite bf16) during dtype narrowing; no pre-clamped copy is
+  needed.
