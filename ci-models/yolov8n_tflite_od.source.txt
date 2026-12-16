@@ -1,0 +1,5 @@
+model: Synaptics/yolo @ c66406462b8b20eb934964a8a3e51306af0d4c32 / yolov8n_full_integer_quant_320_od.tflite
+importer: tosa-converter-for-tflite --bytecode, printed with the compiler's MLIR
+flags: --skip-mode
+assignments: 245 nss, 1 css (SOFTMAX_237)
+generated: 2026-12-15 with torq-gen-config discover

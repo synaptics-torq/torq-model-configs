@@ -1,0 +1,5 @@
+model: Synaptics/MobileNetV2 @ 9c382aa74bac5525556a8c8c20bee2c71078fb17 / MobileNetV2_int8.tflite
+importer: tosa-converter-for-tflite --bytecode, printed with the compiler's MLIR
+flags: --skip-mode --skip-executors=host
+assignments: 65 nss
+generated: 2026-12-15 with torq-gen-config discover

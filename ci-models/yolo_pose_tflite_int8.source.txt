@@ -1,0 +1,4 @@
+model: Synaptics/yolo @ c66406462b8b20eb934964a8a3e51306af0d4c32 / yolov8s-pose_full_integer_quant_320.tflite
+importer: tosa-converter-for-tflite --bytecode, printed with the compiler's MLIR
+assignments: NSS for every mapped op except SOFTMAX on CSS
+generated: 2026-12-16 from TFLite-to-MLIR source locations, not a full torq-gen-config discovery
