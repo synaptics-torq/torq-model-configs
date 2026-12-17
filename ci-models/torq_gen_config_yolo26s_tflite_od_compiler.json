@@ -1,0 +1,1313 @@
+{
+  "op_assignments": {
+    "826:12": {
+      "executor": "nss"
+    },
+    "828:12": {
+      "executor": "nss"
+    },
+    "831:12": {
+      "executor": "nss"
+    },
+    "833:12": {
+      "executor": "nss"
+    },
+    "835:12": {
+      "executor": "nss"
+    },
+    "838:12": {
+      "executor": "nss"
+    },
+    "840:12": {
+      "executor": "nss"
+    },
+    "842:12": {
+      "executor": "nss"
+    },
+    "845:12": {
+      "executor": "nss"
+    },
+    "847:12": {
+      "executor": "nss"
+    },
+    "848:12": {
+      "executor": "nss"
+    },
+    "850:12": {
+      "executor": "nss"
+    },
+    "853:12": {
+      "executor": "nss"
+    },
+    "855:12": {
+      "executor": "nss"
+    },
+    "857:12": {
+      "executor": "nss"
+    },
+    "860:12": {
+      "executor": "nss"
+    },
+    "865:12": {
+      "executor": "nss"
+    },
+    "867:12": {
+      "executor": "nss"
+    },
+    "868:12": {
+      "executor": "nss"
+    },
+    "869:12": {
+      "executor": "nss"
+    },
+    "870:12": {
+      "executor": "nss"
+    },
+    "871:12": {
+      "executor": "nss"
+    },
+    "873:12": {
+      "executor": "nss"
+    },
+    "876:12": {
+      "executor": "nss"
+    },
+    "878:12": {
+      "executor": "nss"
+    },
+    "880:12": {
+      "executor": "nss"
+    },
+    "883:12": {
+      "executor": "nss"
+    },
+    "885:12": {
+      "executor": "nss"
+    },
+    "887:12": {
+      "executor": "nss"
+    },
+    "890:12": {
+      "executor": "nss"
+    },
+    "892:12": {
+      "executor": "nss"
+    },
+    "893:12": {
+      "executor": "nss"
+    },
+    "895:12": {
+      "executor": "nss"
+    },
+    "898:12": {
+      "executor": "nss"
+    },
+    "900:12": {
+      "executor": "nss"
+    },
+    "902:12": {
+      "executor": "nss"
+    },
+    "905:12": {
+      "executor": "nss"
+    },
+    "910:12": {
+      "executor": "nss"
+    },
+    "912:12": {
+      "executor": "nss"
+    },
+    "913:12": {
+      "executor": "nss"
+    },
+    "914:12": {
+      "executor": "nss"
+    },
+    "915:12": {
+      "executor": "nss"
+    },
+    "916:12": {
+      "executor": "nss"
+    },
+    "918:12": {
+      "executor": "nss"
+    },
+    "921:12": {
+      "executor": "nss"
+    },
+    "923:12": {
+      "executor": "nss"
+    },
+    "925:12": {
+      "executor": "nss"
+    },
+    "928:12": {
+      "executor": "nss"
+    },
+    "930:12": {
+      "executor": "nss"
+    },
+    "932:12": {
+      "executor": "nss"
+    },
+    "935:12": {
+      "executor": "nss"
+    },
+    "937:12": {
+      "executor": "nss"
+    },
+    "938:12": {
+      "executor": "nss"
+    },
+    "940:12": {
+      "executor": "nss"
+    },
+    "943:12": {
+      "executor": "nss"
+    },
+    "945:12": {
+      "executor": "nss"
+    },
+    "947:12": {
+      "executor": "nss"
+    },
+    "950:12": {
+      "executor": "nss"
+    },
+    "952:12": {
+      "executor": "nss"
+    },
+    "954:12": {
+      "executor": "nss"
+    },
+    "957:12": {
+      "executor": "nss"
+    },
+    "962:12": {
+      "executor": "nss"
+    },
+    "964:12": {
+      "executor": "nss"
+    },
+    "966:12": {
+      "executor": "nss"
+    },
+    "969:12": {
+      "executor": "nss"
+    },
+    "971:12": {
+      "executor": "nss"
+    },
+    "973:12": {
+      "executor": "nss"
+    },
+    "976:12": {
+      "executor": "nss"
+    },
+    "981:12": {
+      "executor": "nss"
+    },
+    "983:12": {
+      "executor": "nss"
+    },
+    "985:12": {
+      "executor": "nss"
+    },
+    "988:12": {
+      "executor": "nss"
+    },
+    "990:12": {
+      "executor": "nss"
+    },
+    "991:12": {
+      "executor": "nss"
+    },
+    "993:12": {
+      "executor": "nss"
+    },
+    "996:12": {
+      "executor": "nss"
+    },
+    "998:12": {
+      "executor": "nss"
+    },
+    "999:12": {
+      "executor": "nss"
+    },
+    "1000:12": {
+      "executor": "nss"
+    },
+    "1001:12": {
+      "executor": "nss"
+    },
+    "1002:12": {
+      "executor": "nss"
+    },
+    "1004:13": {
+      "executor": "nss"
+    },
+    "1007:13": {
+      "executor": "nss"
+    },
+    "1009:13": {
+      "executor": "nss"
+    },
+    "1011:13": {
+      "executor": "nss"
+    },
+    "1014:13": {
+      "executor": "nss"
+    },
+    "1016:13": {
+      "executor": "nss"
+    },
+    "1018:13": {
+      "executor": "nss"
+    },
+    "1021:13": {
+      "executor": "nss"
+    },
+    "1023:13": {
+      "executor": "nss"
+    },
+    "1024:13": {
+      "executor": "nss"
+    },
+    "1026:13": {
+      "executor": "nss"
+    },
+    "1029:13": {
+      "executor": "nss"
+    },
+    "1031:13": {
+      "executor": "nss"
+    },
+    "1033:13": {
+      "executor": "nss"
+    },
+    "1036:13": {
+      "executor": "nss"
+    },
+    "1038:13": {
+      "executor": "nss"
+    },
+    "1040:13": {
+      "executor": "nss"
+    },
+    "1043:13": {
+      "executor": "nss"
+    },
+    "1048:13": {
+      "executor": "nss"
+    },
+    "1050:13": {
+      "executor": "nss"
+    },
+    "1052:13": {
+      "executor": "nss"
+    },
+    "1055:13": {
+      "executor": "nss"
+    },
+    "1057:13": {
+      "executor": "nss"
+    },
+    "1059:13": {
+      "executor": "nss"
+    },
+    "1062:13": {
+      "executor": "nss"
+    },
+    "1067:13": {
+      "executor": "nss"
+    },
+    "1069:13": {
+      "executor": "nss"
+    },
+    "1071:13": {
+      "executor": "nss"
+    },
+    "1074:13": {
+      "executor": "nss"
+    },
+    "1076:13": {
+      "executor": "nss"
+    },
+    "1077:13": {
+      "executor": "nss"
+    },
+    "1079:13": {
+      "executor": "nss"
+    },
+    "1082:13": {
+      "executor": "nss"
+    },
+    "1084:13": {
+      "executor": "nss"
+    },
+    "1085:13": {
+      "executor": "nss"
+    },
+    "1086:13": {
+      "executor": "nss"
+    },
+    "1087:13": {
+      "executor": "nss"
+    },
+    "1088:13": {
+      "executor": "nss"
+    },
+    "1090:13": {
+      "executor": "nss"
+    },
+    "1093:13": {
+      "executor": "nss"
+    },
+    "1095:13": {
+      "executor": "nss"
+    },
+    "1097:13": {
+      "executor": "nss"
+    },
+    "1098:13": {
+      "executor": "nss"
+    },
+    "1099:13": {
+      "executor": "nss"
+    },
+    "1100:13": {
+      "executor": "nss"
+    },
+    "1101:13": {
+      "executor": "nss"
+    },
+    "1103:13": {
+      "executor": "nss"
+    },
+    "1106:13": {
+      "executor": "nss"
+    },
+    "1111:13": {
+      "executor": "nss"
+    },
+    "1113:13": {
+      "executor": "nss"
+    },
+    "1115:13": {
+      "executor": "nss"
+    },
+    "1118:13": {
+      "executor": "nss"
+    },
+    "1120:13": {
+      "executor": "nss"
+    },
+    "1121:13": {
+      "executor": "nss"
+    },
+    "1123:13": {
+      "executor": "nss"
+    },
+    "1124:13": {
+      "executor": "nss"
+    },
+    "1125:13": {
+      "executor": "nss"
+    },
+    "1126:13": {
+      "executor": "nss"
+    },
+    "1127:13": {
+      "executor": "nss"
+    },
+    "1131:13": {
+      "executor": "nss"
+    },
+    "1133:13": {
+      "executor": "nss"
+    },
+    "1134:13": {
+      "executor": "nss"
+    },
+    "1135:13": {
+      "executor": "nss"
+    },
+    "1136:13": {
+      "executor": "nss"
+    },
+    "1138:13": {
+      "executor": "nss"
+    },
+    "1140:13": {
+      "executor": "host"
+    },
+    "1180:13": {
+      "executor": "nss"
+    },
+    "1181:13": {
+      "executor": "nss"
+    },
+    "1182:13": {
+      "executor": "nss"
+    },
+    "1183:13": {
+      "executor": "nss"
+    },
+    "1185:13": {
+      "executor": "nss"
+    },
+    "1186:13": {
+      "executor": "nss"
+    },
+    "1187:13": {
+      "executor": "nss"
+    },
+    "1189:13": {
+      "executor": "nss"
+    },
+    "1191:13": {
+      "executor": "nss"
+    },
+    "1195:13": {
+      "executor": "nss"
+    },
+    "1197:13": {
+      "executor": "nss"
+    },
+    "1198:13": {
+      "executor": "nss"
+    },
+    "1203:13": {
+      "executor": "nss"
+    },
+    "1205:13": {
+      "executor": "nss"
+    },
+    "1207:13": {
+      "executor": "nss"
+    },
+    "1210:13": {
+      "executor": "nss"
+    },
+    "1212:13": {
+      "executor": "nss"
+    },
+    "1217:13": {
+      "executor": "nss"
+    },
+    "1219:13": {
+      "executor": "nss"
+    },
+    "1220:13": {
+      "executor": "nss"
+    },
+    "1221:13": {
+      "executor": "nss"
+    },
+    "1222:13": {
+      "executor": "nss"
+    },
+    "1224:13": {
+      "executor": "nss"
+    },
+    "1227:13": {
+      "executor": "nss"
+    },
+    "1229:13": {
+      "executor": "nss"
+    },
+    "1230:13": {
+      "executor": "nss"
+    },
+    "1231:13": {
+      "executor": "nss"
+    },
+    "1232:13": {
+      "executor": "nss"
+    },
+    "1233:13": {
+      "executor": "nss"
+    },
+    "1235:13": {
+      "executor": "nss"
+    },
+    "1238:13": {
+      "executor": "nss"
+    },
+    "1240:13": {
+      "executor": "nss"
+    },
+    "1241:13": {
+      "executor": "nss"
+    },
+    "1243:13": {
+      "executor": "nss"
+    },
+    "1246:13": {
+      "executor": "nss"
+    },
+    "1248:13": {
+      "executor": "nss"
+    },
+    "1250:13": {
+      "executor": "nss"
+    },
+    "1253:13": {
+      "executor": "nss"
+    },
+    "1255:13": {
+      "executor": "nss"
+    },
+    "1257:13": {
+      "executor": "nss"
+    },
+    "1260:13": {
+      "executor": "nss"
+    },
+    "1265:13": {
+      "executor": "nss"
+    },
+    "1267:13": {
+      "executor": "nss"
+    },
+    "1269:13": {
+      "executor": "nss"
+    },
+    "1272:13": {
+      "executor": "nss"
+    },
+    "1274:13": {
+      "executor": "nss"
+    },
+    "1276:13": {
+      "executor": "nss"
+    },
+    "1279:13": {
+      "executor": "nss"
+    },
+    "1284:13": {
+      "executor": "nss"
+    },
+    "1286:13": {
+      "executor": "nss"
+    },
+    "1288:13": {
+      "executor": "nss"
+    },
+    "1291:13": {
+      "executor": "nss"
+    },
+    "1293:13": {
+      "executor": "nss"
+    },
+    "1294:13": {
+      "executor": "nss"
+    },
+    "1296:13": {
+      "executor": "nss"
+    },
+    "1299:13": {
+      "executor": "nss"
+    },
+    "1301:13": {
+      "executor": "nss"
+    },
+    "1302:13": {
+      "executor": "nss"
+    },
+    "1303:13": {
+      "executor": "nss"
+    },
+    "1304:13": {
+      "executor": "nss"
+    },
+    "1305:13": {
+      "executor": "nss"
+    },
+    "1307:13": {
+      "executor": "nss"
+    },
+    "1310:13": {
+      "executor": "nss"
+    },
+    "1312:13": {
+      "executor": "nss"
+    },
+    "1313:13": {
+      "executor": "nss"
+    },
+    "1314:13": {
+      "executor": "nss"
+    },
+    "1315:13": {
+      "executor": "nss"
+    },
+    "1316:13": {
+      "executor": "nss"
+    },
+    "1318:13": {
+      "executor": "nss"
+    },
+    "1321:13": {
+      "executor": "nss"
+    },
+    "1323:13": {
+      "executor": "nss"
+    },
+    "1324:13": {
+      "executor": "nss"
+    },
+    "1326:13": {
+      "executor": "nss"
+    },
+    "1329:13": {
+      "executor": "nss"
+    },
+    "1331:13": {
+      "executor": "nss"
+    },
+    "1333:13": {
+      "executor": "nss"
+    },
+    "1336:13": {
+      "executor": "nss"
+    },
+    "1338:13": {
+      "executor": "nss"
+    },
+    "1340:13": {
+      "executor": "nss"
+    },
+    "1343:13": {
+      "executor": "nss"
+    },
+    "1348:13": {
+      "executor": "nss"
+    },
+    "1350:13": {
+      "executor": "nss"
+    },
+    "1352:13": {
+      "executor": "nss"
+    },
+    "1355:13": {
+      "executor": "nss"
+    },
+    "1357:13": {
+      "executor": "nss"
+    },
+    "1359:13": {
+      "executor": "nss"
+    },
+    "1362:13": {
+      "executor": "nss"
+    },
+    "1367:13": {
+      "executor": "nss"
+    },
+    "1369:13": {
+      "executor": "nss"
+    },
+    "1371:13": {
+      "executor": "nss"
+    },
+    "1374:13": {
+      "executor": "nss"
+    },
+    "1376:13": {
+      "executor": "nss"
+    },
+    "1377:13": {
+      "executor": "nss"
+    },
+    "1379:13": {
+      "executor": "nss"
+    },
+    "1382:13": {
+      "executor": "nss"
+    },
+    "1384:13": {
+      "executor": "nss"
+    },
+    "1385:13": {
+      "executor": "nss"
+    },
+    "1386:13": {
+      "executor": "nss"
+    },
+    "1387:13": {
+      "executor": "nss"
+    },
+    "1388:13": {
+      "executor": "nss"
+    },
+    "1390:13": {
+      "executor": "nss"
+    },
+    "1393:13": {
+      "executor": "nss"
+    },
+    "1395:13": {
+      "executor": "nss"
+    },
+    "1397:13": {
+      "executor": "nss"
+    },
+    "1400:13": {
+      "executor": "nss"
+    },
+    "1401:13": {
+      "executor": "nss"
+    },
+    "1403:13": {
+      "executor": "nss"
+    },
+    "1404:13": {
+      "executor": "nss"
+    },
+    "1406:13": {
+      "executor": "nss"
+    },
+    "1409:13": {
+      "executor": "nss"
+    },
+    "1411:13": {
+      "executor": "nss"
+    },
+    "1412:13": {
+      "executor": "nss"
+    },
+    "1414:13": {
+      "executor": "nss"
+    },
+    "1417:13": {
+      "executor": "nss"
+    },
+    "1419:13": {
+      "executor": "nss"
+    },
+    "1421:13": {
+      "executor": "nss"
+    },
+    "1424:13": {
+      "executor": "nss"
+    },
+    "1426:13": {
+      "executor": "nss"
+    },
+    "1428:13": {
+      "executor": "nss"
+    },
+    "1431:13": {
+      "executor": "nss"
+    },
+    "1436:13": {
+      "executor": "nss"
+    },
+    "1438:13": {
+      "executor": "nss"
+    },
+    "1440:13": {
+      "executor": "nss"
+    },
+    "1443:13": {
+      "executor": "nss"
+    },
+    "1445:13": {
+      "executor": "nss"
+    },
+    "1447:13": {
+      "executor": "nss"
+    },
+    "1450:13": {
+      "executor": "nss"
+    },
+    "1455:13": {
+      "executor": "nss"
+    },
+    "1457:13": {
+      "executor": "nss"
+    },
+    "1459:13": {
+      "executor": "nss"
+    },
+    "1462:13": {
+      "executor": "nss"
+    },
+    "1464:13": {
+      "executor": "nss"
+    },
+    "1465:13": {
+      "executor": "nss"
+    },
+    "1467:13": {
+      "executor": "nss"
+    },
+    "1470:13": {
+      "executor": "nss"
+    },
+    "1472:13": {
+      "executor": "nss"
+    },
+    "1473:13": {
+      "executor": "nss"
+    },
+    "1474:13": {
+      "executor": "nss"
+    },
+    "1475:13": {
+      "executor": "nss"
+    },
+    "1476:13": {
+      "executor": "nss"
+    },
+    "1478:13": {
+      "executor": "nss"
+    },
+    "1481:13": {
+      "executor": "nss"
+    },
+    "1483:13": {
+      "executor": "nss"
+    },
+    "1485:13": {
+      "executor": "nss"
+    },
+    "1488:13": {
+      "executor": "nss"
+    },
+    "1489:13": {
+      "executor": "nss"
+    },
+    "1491:13": {
+      "executor": "nss"
+    },
+    "1492:13": {
+      "executor": "nss"
+    },
+    "1494:13": {
+      "executor": "nss"
+    },
+    "1497:13": {
+      "executor": "nss"
+    },
+    "1499:13": {
+      "executor": "nss"
+    },
+    "1500:13": {
+      "executor": "nss"
+    },
+    "1502:13": {
+      "executor": "nss"
+    },
+    "1505:13": {
+      "executor": "nss"
+    },
+    "1507:13": {
+      "executor": "nss"
+    },
+    "1509:13": {
+      "executor": "nss"
+    },
+    "1512:13": {
+      "executor": "nss"
+    },
+    "1517:13": {
+      "executor": "nss"
+    },
+    "1519:13": {
+      "executor": "nss"
+    },
+    "1521:13": {
+      "executor": "nss"
+    },
+    "1522:13": {
+      "executor": "nss"
+    },
+    "1523:13": {
+      "executor": "nss"
+    },
+    "1524:13": {
+      "executor": "nss"
+    },
+    "1525:13": {
+      "executor": "nss"
+    },
+    "1529:13": {
+      "executor": "nss"
+    },
+    "1531:13": {
+      "executor": "nss"
+    },
+    "1532:13": {
+      "executor": "nss"
+    },
+    "1533:13": {
+      "executor": "nss"
+    },
+    "1534:13": {
+      "executor": "nss"
+    },
+    "1536:13": {
+      "executor": "nss"
+    },
+    "1538:13": {
+      "executor": "host"
+    },
+    "1578:13": {
+      "executor": "nss"
+    },
+    "1579:13": {
+      "executor": "nss"
+    },
+    "1580:13": {
+      "executor": "nss"
+    },
+    "1581:13": {
+      "executor": "nss"
+    },
+    "1583:13": {
+      "executor": "nss"
+    },
+    "1584:13": {
+      "executor": "nss"
+    },
+    "1585:13": {
+      "executor": "nss"
+    },
+    "1587:13": {
+      "executor": "nss"
+    },
+    "1589:13": {
+      "executor": "nss"
+    },
+    "1593:13": {
+      "executor": "nss"
+    },
+    "1595:13": {
+      "executor": "nss"
+    },
+    "1596:13": {
+      "executor": "nss"
+    },
+    "1601:13": {
+      "executor": "nss"
+    },
+    "1603:13": {
+      "executor": "nss"
+    },
+    "1605:13": {
+      "executor": "nss"
+    },
+    "1608:13": {
+      "executor": "nss"
+    },
+    "1610:13": {
+      "executor": "nss"
+    },
+    "1615:13": {
+      "executor": "nss"
+    },
+    "1617:13": {
+      "executor": "nss"
+    },
+    "1618:13": {
+      "executor": "nss"
+    },
+    "1619:13": {
+      "executor": "nss"
+    },
+    "1620:13": {
+      "executor": "nss"
+    },
+    "1621:13": {
+      "executor": "nss"
+    },
+    "1623:13": {
+      "executor": "nss"
+    },
+    "1626:13": {
+      "executor": "nss"
+    },
+    "1628:13": {
+      "executor": "nss"
+    },
+    "1630:13": {
+      "executor": "nss"
+    },
+    "1633:13": {
+      "executor": "nss"
+    },
+    "1635:13": {
+      "executor": "nss"
+    },
+    "1637:13": {
+      "executor": "nss"
+    },
+    "1640:13": {
+      "executor": "nss"
+    },
+    "1642:13": {
+      "executor": "nss"
+    },
+    "1644:13": {
+      "executor": "nss"
+    },
+    "1645:13": {
+      "executor": "nss"
+    },
+    "1646:13": {
+      "executor": "nss"
+    },
+    "1648:13": {
+      "executor": "nss"
+    },
+    "1651:13": {
+      "executor": "nss"
+    },
+    "1653:13": {
+      "executor": "nss"
+    },
+    "1655:13": {
+      "executor": "nss"
+    },
+    "1658:13": {
+      "executor": "nss"
+    },
+    "1660:13": {
+      "executor": "nss"
+    },
+    "1662:13": {
+      "executor": "nss"
+    },
+    "1663:13": {
+      "executor": "nss"
+    },
+    "1664:13": {
+      "executor": "nss"
+    },
+    "1666:13": {
+      "executor": "nss"
+    },
+    "1669:13": {
+      "executor": "nss"
+    },
+    "1671:13": {
+      "executor": "nss"
+    },
+    "1673:13": {
+      "executor": "nss"
+    },
+    "1676:13": {
+      "executor": "nss"
+    },
+    "1678:13": {
+      "executor": "nss"
+    },
+    "1680:13": {
+      "executor": "nss"
+    },
+    "1681:13": {
+      "executor": "nss"
+    },
+    "1682:13": {
+      "executor": "nss"
+    },
+    "1683:13": {
+      "executor": "nss"
+    },
+    "1684:13": {
+      "executor": "nss"
+    },
+    "1685:13": {
+      "executor": "nss"
+    },
+    "1687:13": {
+      "executor": "nss"
+    },
+    "1689:13": {
+      "executor": "nss"
+    },
+    "1692:13": {
+      "executor": "nss"
+    },
+    "1694:13": {
+      "executor": "nss"
+    },
+    "1696:13": {
+      "executor": "nss"
+    },
+    "1699:13": {
+      "executor": "nss"
+    },
+    "1702:13": {
+      "executor": "nss"
+    },
+    "1704:13": {
+      "executor": "nss"
+    },
+    "1707:13": {
+      "executor": "nss"
+    },
+    "1709:13": {
+      "executor": "nss"
+    },
+    "1711:13": {
+      "executor": "nss"
+    },
+    "1714:13": {
+      "executor": "nss"
+    },
+    "1716:13": {
+      "executor": "nss"
+    },
+    "1718:13": {
+      "executor": "nss"
+    },
+    "1719:13": {
+      "executor": "nss"
+    },
+    "1721:13": {
+      "executor": "nss"
+    },
+    "1723:13": {
+      "executor": "nss"
+    },
+    "1726:13": {
+      "executor": "nss"
+    },
+    "1728:13": {
+      "executor": "nss"
+    },
+    "1730:13": {
+      "executor": "nss"
+    },
+    "1733:13": {
+      "executor": "nss"
+    },
+    "1736:13": {
+      "executor": "nss"
+    },
+    "1738:13": {
+      "executor": "nss"
+    },
+    "1741:13": {
+      "executor": "nss"
+    },
+    "1743:13": {
+      "executor": "nss"
+    },
+    "1745:13": {
+      "executor": "nss"
+    },
+    "1748:13": {
+      "executor": "nss"
+    },
+    "1750:13": {
+      "executor": "nss"
+    },
+    "1752:13": {
+      "executor": "nss"
+    },
+    "1753:13": {
+      "executor": "nss"
+    },
+    "1755:13": {
+      "executor": "nss"
+    },
+    "1757:13": {
+      "executor": "nss"
+    },
+    "1760:13": {
+      "executor": "nss"
+    },
+    "1762:13": {
+      "executor": "nss"
+    },
+    "1764:13": {
+      "executor": "nss"
+    },
+    "1767:13": {
+      "executor": "nss"
+    },
+    "1770:13": {
+      "executor": "nss"
+    },
+    "1772:13": {
+      "executor": "nss"
+    },
+    "1775:13": {
+      "executor": "nss"
+    },
+    "1777:13": {
+      "executor": "nss"
+    },
+    "1779:13": {
+      "executor": "nss"
+    },
+    "1782:13": {
+      "executor": "nss"
+    },
+    "1784:13": {
+      "executor": "nss"
+    },
+    "1786:13": {
+      "executor": "nss"
+    },
+    "1787:13": {
+      "executor": "nss"
+    },
+    "1788:13": {
+      "executor": "nss"
+    },
+    "1789:13": {
+      "executor": "nss"
+    },
+    "1790:13": {
+      "executor": "nss"
+    },
+    "1791:13": {
+      "executor": "nss"
+    },
+    "1792:13": {
+      "executor": "nss"
+    },
+    "1793:13": {
+      "executor": "nss"
+    },
+    "1797:13": {
+      "executor": "nss"
+    },
+    "1802:13": {
+      "executor": "nss"
+    },
+    "1807:13": {
+      "executor": "nss"
+    },
+    "1812:13": {
+      "executor": "nss"
+    },
+    "1817:13": {
+      "executor": "nss"
+    },
+    "1819:13": {
+      "executor": "nss"
+    },
+    "1822:13": {
+      "executor": "nss"
+    },
+    "1824:13": {
+      "executor": "nss"
+    },
+    "1828:13": {
+      "executor": "nss"
+    },
+    "1829:13": {
+      "executor": "nss"
+    },
+    "1831:13": {
+      "executor": "nss"
+    }
+  },
+  "model_name": "yolo26s_full_integer_quant_320_od"
+}

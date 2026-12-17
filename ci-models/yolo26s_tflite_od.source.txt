@@ -1,0 +1,5 @@
+model: Synaptics/yolov26n_od @ 7183a0e9250705b2400ae8148ab047cbdc2f184c / yolo26s_full_integer_quant_320_od.tflite
+importer: tosa-converter-for-tflite --bytecode, printed with the compiler's MLIR
+flags: --skip-mode --dedup-layers
+assignments: 434 nss, 2 host (SOFTMAX_151 and SOFTMAX_324)
+generated: 2026-12-16 with torq-gen-config discover
